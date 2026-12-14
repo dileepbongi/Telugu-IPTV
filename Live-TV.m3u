@@ -61,8 +61,9 @@ http://innovationdns.eu:80/play/live.php?mac=00:1A:79:11:C4:7A&stream=1275549&ex
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Kids",Pogo
 http://tv.cloudcdn.me:80/live.ts?channelId=256&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Kids",Ten TV
-https://www.youtube.com/watch?v=Dad7k52NoTw
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Kids",Cartoon Network
+http://tv.cloudcdn.me:80/live.ts?channelId=43450&uid=27603&deviceMac=00:1A:79:01:35:35
+
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Movies",Dhoomakethu
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797257473/22134
