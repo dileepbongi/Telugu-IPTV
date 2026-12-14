@@ -1,23 +1,42 @@
+
 #EXTM3U
-#EXTINF:-1 group-title="Telugu",Star Maa Movies FHD
+
+# ===== TELUGU GEC =====
+#EXTINF:-1 group-title="Telugu-GEC",Star Maa Movies FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Star Maa FHD
+#EXTINF:-1 group-title="Telugu-GEC",Star Maa FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Star Maa Gold FHD
+#EXTINF:-1 group-title="Telugu-GEC",Star Maa Gold FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Star Maa Music
+#EXTINF:-1 group-title="Telugu-GEC",Star Maa Music
 http://tv.cloudcdn.me:80/live.ts?channelId=90013&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Gemini TV FHD
+#EXTINF:-1 group-title="Telugu-GEC",Gemini TV FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43455&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Gemini Movies FHD
+#EXTINF:-1 group-title="Telugu-GEC",Gemini Movies FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43453&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Gemini Music FHD
+#EXTINF:-1 group-title="Telugu-GEC",Gemini Music FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43454&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Zee Telugu FHD
+#EXTINF:-1 group-title="Telugu-GEC",Zee Telugu FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43468&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",Zee Cinemalu FHD
+#EXTINF:-1 group-title="Telugu-GEC",Zee Cinemalu FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",ETV FHD
+#EXTINF:-1 group-title="Telugu-GEC",ETV FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Telugu",ETV Plus FHD
+#EXTINF:-1 group-title="Telugu-GEC",ETV Plus FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
+
+# ===== TELUGU NEWS =====
+#EXTINF:-1 group-title="Telugu-NEWS",TV9
+http://tv.cloudcdn.me:80/live.ts?channelId=43465&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 group-title="Telugu-NEWS",TV5
+http://tv.cloudcdn.me:80/live.ts?channelId=90002&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 group-title="Telugu-NEWS",NTV
+http://tv.cloudcdn.me:80/live.ts?channelId=43461&uid=27603&deviceMac=00:1A:79:01:35:35
+
+# ===== SPORTS =====
+#EXTINF:-1 group-title="Sports",TV9
+http://tv.cloudcdn.me:80/live.ts?channelId=43465&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 group-title="Sports",TV5
+http://tv.cloudcdn.me:80/live.ts?channelId=90002&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 group-title="Sports",NTV
+http://tv.cloudcdn.me:80/live.ts?channelId=43461&uid=27603&deviceMac=00:1A:79:01:35:35
