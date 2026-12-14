@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies FHD" group-title="Telugu-GEC",Star Maa Movies FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-GEC",Star Maa FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies FHD" group-title="Telugu-GEC",Star Maa Movies FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="StarMaaGold.in" tvg-name="Star Maa Gold FHD" group-title="Telugu-GEC",Star Maa Gold FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="StarMaaMusic.in" tvg-name="Star Maa Music" group-title="Telugu-GEC",Star Maa Music
