@@ -27,3 +27,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43465&uid=27603&deviceMac=00:1A:79:01
 http://tv.cloudcdn.me:80/live.ts?channelId=90002&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Telugu-NEWS",NTV
 http://tv.cloudcdn.me:80/live.ts?channelId=43461&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Sports",Star Sports 1 FHD Telugu
+http://tv.cloudcdn.me:80/live.ts?channelId=288&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Sports",Star Sports 1 FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=293&uid=27603&deviceMac=00:1A:79:01:35:35
