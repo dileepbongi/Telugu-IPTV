@@ -35,6 +35,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=90017&uid=27603&deviceMac=00:1A:79:01
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Telugu-NEWS",Sakshi TV
 http://tv.cloudcdn.me:80/live.ts?channelId=89995&uid=27603&deviceMac=00:1A:79:01:35:35
 
+http://innovationdns.eu:80/play/live.php?mac=00:1A:79:11:C4:7A&stream=1024832&extension=ts&play_token=edXXf57YlY
+
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Sports",Star Sports 1 FHD Telugu
 http://tv.cloudcdn.me:80/live.ts?channelId=288&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Sports",Star Sports 1 FHD
@@ -48,6 +50,14 @@ http://tv.cloudcdn.me:80/live.ts?channelId=39098&uid=27603&deviceMac=00:1A:79:01
 http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",Star Movies Select FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=199&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",HBO FHD
+http://tv.cloudcdn.me:80/live.ts?channelId=132161&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",HBO
+http://tv.cloudcdn.me:80/live.ts?channelId=49858&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",HBO Zone
+http://innovationdns.eu:80/play/live.php?mac=00:1A:79:11:C4:7A&stream=1275553&extension=ts&play_token=DuGnJdZ59w
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",HBO Max
+http://innovationdns.eu:80/play/live.php?mac=00:1A:79:11:C4:7A&stream=1275549&extension=ts&play_token=fH2Y7Zem9G
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Kids",Pogo
 http://tv.cloudcdn.me:80/live.ts?channelId=256&uid=27603&deviceMac=00:1A:79:01:35:35
