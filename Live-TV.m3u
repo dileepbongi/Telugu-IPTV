@@ -22,6 +22,11 @@ https://cdn.pishow.tv/ott/live/280/master.m3u8
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="News",inews
 https://cdn.pishow.tv/ott/live/411/master.m3u8
 
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="ENG-Mov",HBO HD
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="ENG-Mov",Star Movie
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+
 https://tinyurl.com/telugu-m3u
 
 
