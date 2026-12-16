@@ -1,4 +1,31 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Star Maa
+http://cdn.pishow.tv/live/937/master.m3u8
+#EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies FHD" group-title="Telugu-GEC",Star Maa Movies FHD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies FHD" group-title="Telugu-GEC",Star Maa Maa Gold
+http://cdn.pishow.tv/live/949/master.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Star Maa Music
+http://cdn.pishow.tv/live/951/master.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Gemini
+https://livestream4.sunnxt.com/a1a61fa1811c4d20a5c2d5e14cdc0cd2/GeminiTVB_IN_index.mpd
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Gemini Sun Nxt
+https://livestream4.sunnxt.com/3317421d8c2d4d2c900b79b61c7d9d95/GeminiTV_IN_index.mpd
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Gemini Movies
+https://geminimovieshd.akamaized.net/ec0d4961a002442295f91efc9d675c9d/GeminiMoviesHDB_IN_index.mpd
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Gemini Music
+https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN_index.mpd
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Zee Telugu
+http://cdn.pishow.tv/live/1564/master.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",Zee Cinemalu
+http://cdn.pishow.tv/live/1546/master.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",ETV
+https://yupp-music.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/etvhd_https/index.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-TV",ETV Plus
+https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-5_cloud_in/index.m3u8
+
+
 #EXTINF:-1 tvg-id="StarMaa.in" tvg-name="Star Maa FHD" group-title="Telugu-GEC",Star Maa FHD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies FHD" group-title="Telugu-GEC",Star Maa Movies FHD
@@ -21,6 +48,8 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=27603&deviceMac=00:1A:79:01
 http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus FHD" group-title="Telugu-GEC",ETV Plus FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus FHD" group-title="Telugu-GEC",ETV Plus FHD_1
+https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-5_cloud_in/index.m3u8
 
 #EXTINF:-1 tvg-id="TV9Telugu.in" tvg-name="TV9" group-title="Telugu-NEWS",TV9
 http://tv.cloudcdn.me:80/live.ts?channelId=43465&uid=27603&deviceMac=00:1A:79:01:35:35
@@ -46,8 +75,11 @@ http://tv.cloudcdn.me:80/live.ts?channelId=298&uid=27603&deviceMac=00:1A:79:01:3
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Sports",Star Sports 3 FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=39098&uid=27603&deviceMac=00:1A:79:01:35:35
 
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",Star Movies FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",Star Movies HD
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",Star Movies
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+#http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",Star Movies Select FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=199&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Eng Movi",HBO FHD
