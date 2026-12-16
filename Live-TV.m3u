@@ -4,6 +4,10 @@
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797257473/22134
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Movies",Scene
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797269730/22219
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Movies",Enemy of the Smuggler
+http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2195476.mkv&play_token=mna3COLLQo&type=movie
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Movies",Sigma
+http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2178999.mkv&play_token=YzvPuKCVW6&type=movie
 
 https://tinyurl.com/telugu-m3u
 https://raw.githubusercontent.com/raghunathns/Tel-Hin-Eng/refs/heads/main/Telhineng.m3u
