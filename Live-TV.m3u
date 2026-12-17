@@ -18,18 +18,19 @@ http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Music
 http://tv.cloudcdn.me:80/live.ts?channelId=90013&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini
-
+http://tv.cloudcdn.me:80/live.ts?channelId=43455&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Movies
-
+http://tv.cloudcdn.me:80/live.ts?channelId=43453&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Music
-
+http://tv.cloudcdn.me:80/live.ts?channelId=43454&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Telugu
-
+http://tv.cloudcdn.me:80/live.ts?channelId=43468&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Cinemalu
-
+http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Etv
-
+auto http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",ETV Plus
+http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="News",TV9
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
