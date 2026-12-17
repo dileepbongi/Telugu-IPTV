@@ -9,6 +9,28 @@ http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2195476.m
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Movies",Sigma
 http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2178999.mkv&play_token=YzvPuKCVW6&type=movie
 
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa
+http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Movies
+http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Gold
+http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Music
+http://tv.cloudcdn.me:80/live.ts?channelId=90013&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Movies
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Music
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Telugu
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Cinemalu
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Etv
+
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",ETV Plus
+
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="News",TV9
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="News",TV5
