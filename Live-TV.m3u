@@ -22,6 +22,30 @@ http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2178999.m
 #EXTINF:-1 group-title="Movies",My Mega Folder
 https://mega.nz/folder/rkxB3SoJ#MrNpPTOOHZ0Ns35ohkIqXQ
 
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Star Maa
+https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maatvhd_live_https/index.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Maa Movies
+https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maamovies_live_https/index.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Maa Gold
+http://cdn.pishow.tv/live/949/master.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Maa Music
+http://cdn.pishow.tv/live/951/master.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Gemini
+https://livestream14.sunnxt.com/e778d9c98488494b9c9b38f9c48b63ec/GeminiTVHDB_IN_index.mpd
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Gemini Movies
+https://geminimovieshd.akamaized.net/ec0d4961a002442295f91efc9d675c9d/GeminiMoviesHDB_IN_index.mpd
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Gemini Music
+https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN_index.mpd
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Zee Telugu
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",Zee Cinemalu
+http://cdn.pishow.tv/live/1546/master.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",ETV
+https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",ETV Plus
+https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-5_cloud_in/index.m3u8
+#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Main",ETV Cinema
+https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa
 http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
