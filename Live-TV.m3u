@@ -26,10 +26,6 @@ http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01
 http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
 #EXTINF:-1 group-title="Tel-GEC",iptv-org Telugu Playlist (tel.m3u)
 https://iptv-org.github.io/iptv/languages/tel.m3u
-#EXTINF:-1 group-title="Tel-GEC",iptv-org English Playlist (eng.m3u)
-https://iptv-org.github.io/iptv/languages/eng.m3u
-#EXTINF:-1 group-title="Tel-GEC",iptv-org Hindi Playlist (hin.m3u)
-https://iptv-org.github.io/iptv/languages/hin.m3u
 
 #EXTINF:-1 group-title="Tel-Movies",jailer2
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797589914/22170
