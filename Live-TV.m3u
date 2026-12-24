@@ -1,5 +1,6 @@
 #EXTM3U
 
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-Movies",jailer2
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797589914/22170
 #EXTINF:-1 group-title="Movies",ENE Repeat
@@ -21,30 +22,6 @@ http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2178999.m
 
 #EXTINF:-1 group-title="Movies",My Mega Folder
 https://mega.nz/folder/rkxB3SoJ#MrNpPTOOHZ0Ns35ohkIqXQ
-
-
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa
-http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Movies
-http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Gold
-http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",StarMaa Music
-http://tv.cloudcdn.me:80/live.ts?channelId=90013&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini
-http://tv.cloudcdn.me:80/live.ts?channelId=43455&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Movies
-http://tv.cloudcdn.me:80/live.ts?channelId=43453&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Gemini Music
-http://tv.cloudcdn.me:80/live.ts?channelId=43454&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Telugu
-http://tv.cloudcdn.me:80/live.ts?channelId=43468&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Zee Cinemalu
-http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",Etv
-auto http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="Tel-GEC",ETV Plus
-http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
 
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="News",TV9
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
@@ -69,7 +46,7 @@ https://tinyurl.com/telugu-m3u
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="ENG-Mov",Sony Pix HD
 https://sliv.tgaadi.workers.dev/pixhd.m3u8
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" group-title="ENG-Mov",Sony Pix SD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
+
 
 
 
