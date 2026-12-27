@@ -1,30 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="Tel-GEC",Star Maa FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43458&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Star Maa Movies
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1 group-title="Tel-GEC",Star Maa Movies FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=78831&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Star Maa Gold FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43457&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Star Maa Music
-http://tv.cloudcdn.me:80/live.ts?channelId=90013&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Gemini TV FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43455&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Gemini Movies FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43453&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Gemini Music FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43454&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Zee Telugu FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43468&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",Zee Cinemalu FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",ETV FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=90004&uid=27603&deviceMac=00:1A:79:01:35:35
-#EXTINF:-1 group-title="Tel-GEC",ETV Plus FHD
-http://tv.cloudcdn.me:80/live.ts?channelId=90014&uid=27603&deviceMac=00:1A:79:01:35:35
-
 #EXTINF:-1 group-title="Tel-Movies",jailer2
 http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797589914/22170
 #EXTINF:-1 group-title="Movies",ENE Repeat
