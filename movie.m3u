@@ -1,0 +1,23 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Tel-Movies",jailer2
+http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797589914/22170
+#EXTINF:-1 group-title="Movies",ENE Repeat
+https://mega.nz/embed/WkAnGbiL#jyCdLhQQSmtO1UVso7y2V2ML171iyy6oiarue3oPH0Q
+#EXTINF:-1 group-title="Tel-Movies",Lenin Pandiyan
+http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797590000/22116
+#EXTINF:-1 group-title="Tel-Movies",Bhogi
+http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797589752/22249
+#EXTINF:-1 group-title="Tel-Movies",Viswanathan & Sons
+http://tv.cloudcdn.me:80/vod?movieId=21981&uid=27603&deviceMac=00:1A:79:01:35:35
+#EXTINF:-1 group-title="Tel-Movies",Dhoomakethu
+http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797257473/22134
+#EXTINF:-1 group-title="Tel-Movies",Scene
+http://tv.cloudcdn.me:80/movie/00:1A:79:01:35:35/SN_1797269730/22219
+#EXTINF:-1 group-title="Tel-Movies",Enemy of the Smuggler
+http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2195476.mkv&play_token=mna3COLLQo&type=movie
+#EXTINF:-1 group-title="Tel-Movies",Sigma
+http://innovationdns.eu:80/play/movie.php?mac=00:1A:79:11:C4:7A&stream=2178999.mkv&play_token=YzvPuKCVW6&type=movie
+
+#EXTINF:-1 group-title="Movies",My Mega Folder
+https://mega.nz/folder/rkxB3SoJ#MrNpPTOOHZ0Ns35ohkIqXQ
