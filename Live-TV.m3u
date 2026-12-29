@@ -1,7 +1,8 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Telugu",IPTV-Org Telugu
-https://iptv-org.github.io/iptv/languages/tel.m3u
+https://tinyurl.com/telugu-m3u
+
 
 #EXTINF:-1 group-title="Movies",Telugu Movies
 https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/movie.m3u
@@ -11,6 +12,9 @@ https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/tel-ba
 
 #EXTINF:-1 group-title="English",English Channels
 https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/eng.m3u
+
+#EXTINF:-1 group-title="Telugu-github",IPTV-Org Telugu
+https://iptv-org.github.io/iptv/languages/tel.m3u
 
 
 
