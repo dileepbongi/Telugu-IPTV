@@ -1,7 +1,8 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Telugu", Telugu
-https://tinyurl.com/telugu-m3u
+https://gist.githubusercontent.com/gundaboinahanumanthu-cpu/2ed901aabd7b1ec9169ef849a0c93c4d/raw/ETV%20Win.m3u
+#https://tinyurl.com/telugu-m3u
 
 #EXTINF:-1 group-title="Movies",Telugu Movies
 https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/movie.m3u
