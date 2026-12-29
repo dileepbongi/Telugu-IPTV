@@ -8,7 +8,7 @@ https://gist.githubusercontent.com/gundaboinahanumanthu-cpu/2ed901aabd7b1ec9169e
 https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/movie.m3u
 
 #EXTINF:-1 group-title="Telugu Backup",Telugu Backup
-https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/tel-back.m3u
+https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/tel-back-m3u
 
 #EXTINF:-1 group-title="English",English Channels
 https://raw.githubusercontent.com/dileepbongi/Telugu-IPTV/refs/heads/main/eng.m3u
