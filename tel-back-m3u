@@ -1,24 +1,24 @@
 #EXTM3U
 
-#EXTINF:0, group-title="Tel-Back",Gemini Comedy
+#EXTINF:-1 group-title="Tel-Back",Gemini Comedy
 http://mhms11.airtel.tv/wh7f454c46tw2793333123_1682756222/PLTV/88888888/224/3221226510/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini Life
+#EXTINF:-1 group-title="Tel-Back",Gemini Life
 http://mhms11.airtel.tv/wh7f454c46tw1615167956_298914885/PLTV/88888888/224/3221226522/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini Movies
+#EXTINF:-1 group-title="Tel-Back",Gemini Movies
 http://mhms10.airtel.tv/wh7f454c46tw1245696430_1808759359/PLTV/88888888/224/3221226528/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini Music
+#EXTINF:-1 group-title="Tel-Back",Gemini Music
 http://mhms10.airtel.tv/wh7f454c46tw1988628988_1695487624/PLTV/88888888/224/3221226521/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini News
+#EXTINF:-1 group-title="Tel-Back",Gemini News
 http://mhms10.airtel.tv/wh7f454c46tw2176596396_1844960700/PLTV/88888888/224/3221226520/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini TV
+#EXTINF:-1 group-title="Tel-Back",Gemini TV
 http://mhms10.airtel.tv/wh7f454c46tw4133913513_809736806/PLTV/88888888/224/3221226532/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Gemini TV HD
+#EXTINF:-1 group-title="Tel-Back",Gemini TV HD
 http://mhms10.airtel.tv/wh7f454c46tw2717375159_749016567/PLTV/88888888/224/3221226517/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Zee Telugu
+#EXTINF:-1 group-title="Tel-Back",Zee Telugu
 http://cshms3.airtel.tv/wh7f454c46tw4163224253_611767333/PLTV/88888888/224/3221225936/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Zee Telugu Cinema
+#EXTINF:-1 group-title="Tel-Back",Zee Telugu Cinema
 http://cshms3.airtel.tv/wh7f454c46tw3189386479_1439368730/PLTV/88888888/224/3221226098/index.m3u8
-#EXTINF:0, group-title="Tel-Back",Zee Cinemalu
+#EXTINF:-1 group-title="Tel-Back",Zee Cinemalu
 http://z5ams.akamaized.net/zcinemalusd/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 tvg-id="ETVTelugu.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ETV_HD/images/LOGO_HD/image.png" group-title="Tel-Back",ETV Telugu HD (1080p)
