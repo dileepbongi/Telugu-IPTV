@@ -25,3 +25,16 @@ http://z5ams.akamaized.net/zcinemalusd/tracks-v1a1/index.m3u8
 https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8
 #EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png" group-title="Tel-Back",Zee Telugu HD (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
+
+#EXTINF:-1 group-title="News",TV9
+https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
+#EXTINF:-1 group-title="News",TV5
+https://cdn.pishow.tv/ott/live/387/master.m3u8
+#EXTINF:-1 group-title="News",ETV Andhra
+https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
+#EXTINF:-1 group-title="News",ETV News
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+#EXTINF:-1 group-title="News",HMTV
+https://cdn.pishow.tv/ott/live/280/master.m3u8
+#EXTINF:-1 group-title="News",inews
+https://cdn.pishow.tv/ott/live/411/master.m3u8
