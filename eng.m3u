@@ -3,15 +3,15 @@
 #EXTINF:-1 group-title="Sports",Willow HD
 http://50.7.198.170:8081/abcd/willow/playlist.m3u8
 
-#EXTINF:-1 group-title="ENG-Mov",HBO HD
+#EXTINF:-1 group-title="E M C",HBO HD
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
-#EXTINF:-1 group-title="ENG-Mov",Star Movie
+#EXTINF:-1 group-title="E M C",Star Movie
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
-#EXTINF:-1 group-title="ENG-Mov",Star Movie (Backup)
+#EXTINF:-1 group-title="E M C",Star Movie (Backup)
 http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
-# #EXTINF:-1 group-title="ENG-Mov",Star Movies HD
+# #EXTINF:-1 group-title="E M C",Star Movies HD
 # https://tinyurl.com/telugu-m3u
-#EXTINF:-1 group-title="ENG-Mov",Sony Pix HD
+#EXTINF:-1 group-title="E M C",Sony Pix HD
 https://sliv.tgaadi.workers.dev/pixhd.m3u8
-#EXTINF:-1 group-title="ENG-Mov",Sony Pix SD
+#EXTINF:-1 group-title="E M C",Sony Pix SD
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
